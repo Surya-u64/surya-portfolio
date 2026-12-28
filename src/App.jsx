@@ -27,7 +27,7 @@ const stats = [
     link: CYBERSEC_PROOF,
   },
   { value: "3rd", sub: "Catch-24 Hackathon", link: HACKATHON_PROOF },
-  { value: "11+", sub: "Technologies Mastered" },
+  { value: "10+", sub: "Tools & Frameworks" },
   { value: "100%", sub: "Certified Java Full Stack", link: JAVA_CERT_LINK },
 ];
 
